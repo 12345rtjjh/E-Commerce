@@ -7,8 +7,11 @@ import CategoryGrid from './componnets/CategoryGrid';
 import FeaturedProducts from './componnets/FeaturedProducts';
 import Footer from './componnets/Footer';
 
+
+
 const App = () => {
 
+  
   const [allProducts,setAllProducts]=useState([]);
 
  useEffect(()=>{
@@ -20,7 +23,7 @@ const App = () => {
  }
    fetchData();
  },[])
-console.log(allProducts[0])
+// console.log(allProducts[0])
  
   // const featuredProducts = [
   //   { id: 1, name: 'Wireless Headphones', price: 79.99, rating: 4.5, image: '🎧', badge: 'Sale' },
@@ -37,6 +40,7 @@ console.log(allProducts[0])
     { id: 5, name: 'Toys', icon: '🧸', color: '#f9ca24' },
     { id: 6, name: 'Sports', icon: '⚽', color: '#6ab04c' },
   ];
+
 
   return (
     <div className="app">

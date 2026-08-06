@@ -4,7 +4,8 @@ import './Navbar.css';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [cartCount, setCartCount] = useState(3);
+  // const [cartCount, setCartCount] = useState(3);
+  const cartCount=3
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);

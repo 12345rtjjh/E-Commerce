@@ -1,21 +1,21 @@
 // components/ProductCard.jsx
 import React, { useState } from 'react';
 import './ProductCard.css';
+import { useNavigate } from 'react-router-dom';
 
 const ProductCard = ({ product }) => {
   const [isWishlisted, setIsWishlisted] = useState(false);
+  const navigate=useNavigate();
+  function MoveToSingleCard(){
+  navigate('/card')
+  }
 
   const renderStars = (rating) => {
     const fullStars = Math.floor(rating);
-    // const hasHalfStar = rating % 1 >= 0.5;
-    // const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
-
     return (
       <>
         {'★'.repeat(fullStars)}
         {'☆'.repeat(5-fullStars)}
-        {/* {hasHalfStar && '☆'} */}
-        {/* {'★'.repeat(emptyStars)} */}
       </>
     );
   };
@@ -43,7 +43,7 @@ const ProductCard = ({ product }) => {
             <span className="original-price">${product.originalPrice.toFixed(2)}</span>
           )}
         </div>
-        <button className="add-to-cart">Add to Cart</button>
+        <button className="add-to-cart" onClick={MoveToSingleCard}>Add to Cart</button>
       </div>
     </div>
   );
