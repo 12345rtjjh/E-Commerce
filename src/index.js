@@ -6,11 +6,10 @@ import reportWebVitals from './reportWebVitals';
 import {createBrowserRouter, RouterProvider } from 'react-router-dom';
 import SingleCard from './componnets/SingleCard';
 
-
 const router=createBrowserRouter([
   {
     path:'/',
-    element: <App/>
+    element: <App />
   },
   {
     path:'/card',
