@@ -7,14 +7,15 @@ const ProductCard = ({ product }) => {
 
   const renderStars = (rating) => {
     const fullStars = Math.floor(rating);
-    const hasHalfStar = rating % 1 >= 0.5;
-    const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
+    // const hasHalfStar = rating % 1 >= 0.5;
+    // const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
 
     return (
       <>
         {'★'.repeat(fullStars)}
-        {hasHalfStar && '☆'}
-        {'★'.repeat(emptyStars)}
+        {'☆'.repeat(5-fullStars)}
+        {/* {hasHalfStar && '☆'} */}
+        {/* {'★'.repeat(emptyStars)} */}
       </>
     );
   };
@@ -22,7 +23,7 @@ const ProductCard = ({ product }) => {
   return (
     <div className="product-card">
       <div className="product-image">
-        <img src={product.images[0]}></img>
+        <img src={product.images[0]} alt={product.brand}></img>
          <button 
           className={`wishlist-btn ${isWishlisted ? 'active' : ''}`}
           onClick={() => setIsWishlisted(!isWishlisted)}
@@ -37,7 +38,10 @@ const ProductCard = ({ product }) => {
           <span className="rating-number">{product.rating}</span>
         </div>
         <div className="product-price">
-          <span className="current-price">${product.price}</span>
+          <span className="current-price">${product.price.toFixed(2)}</span>
+          {product.originalPrice && (
+            <span className="original-price">${product.originalPrice.toFixed(2)}</span>
+          )}
         </div>
         <button className="add-to-cart">Add to Cart</button>
       </div>
