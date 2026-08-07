@@ -1,7 +1,6 @@
 // App.js
 import React, { useEffect, useState } from 'react';
 import './App.css';
-import Navbar from './componnets/Navbar';
 import Hero from './componnets/Hero';
 import CategoryGrid from './componnets/CategoryGrid';
 import FeaturedProducts from './componnets/FeaturedProducts';
@@ -44,7 +43,7 @@ const App = () => {
 
   return (
     <div className="app">
-      <Navbar />
+      {/* <Navbar /> */}
       <Hero />
       <CategoryGrid categories={categories} />
       <FeaturedProducts products={allProducts} />

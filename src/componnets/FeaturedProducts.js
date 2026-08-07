@@ -1,9 +1,12 @@
-// components/FeaturedProducts.jsx
-import React from 'react';
+
 import ProductCard from './ProductCard';
 import './FeaturedProducts.css';
 
+
+
 const FeaturedProducts = ({ products }) => {
+  
+
   return (
     <section className="featured-products">
       <div className="container">

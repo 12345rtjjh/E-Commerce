@@ -5,6 +5,7 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import {createBrowserRouter, RouterProvider } from 'react-router-dom';
 import SingleCard from './componnets/SingleCard';
+import Navbar from './componnets/Navbar';
 
 const router=createBrowserRouter([
   {
@@ -20,6 +21,7 @@ const router=createBrowserRouter([
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
+    <Navbar/>
   <RouterProvider router={router}/>
 
     

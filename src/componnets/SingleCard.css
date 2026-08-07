@@ -1,0 +1,99 @@
+#fullsingleCard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+#singleCard{
+    height: 90vh;
+    width: 95vw;
+    border: 2px solid rgb(231, 214, 214);
+    /* box-shadow:rgb(224, 218, 218); */
+    display: flex;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+#imageDIV{
+    height:80%;
+    width:50%;
+}
+#imageDIV img{
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+}
+#DescriptionData{
+    display: flex;
+    flex-direction: column;
+    margin-top: 6%;
+}
+#description{
+    font-size: 25px;
+    flex-wrap: wrap;
+}
+.ratingS{
+    margin-top: 2px;
+}
+#category{
+    margin-top: 5px;
+    font-size: 20px;
+}
+#price{
+    font-size: 50px;
+    margin-top: 10px;
+}
+
+#addTOCart{
+margin-top: 100px;
+    width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #e94560, #c23152);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+#discount{
+    font-size: 30px;
+    margin-top: 10px;
+}
+#discount span{
+    /* font-size: 30px; */
+    color: #c23152;
+}
+#available{
+    font-size: 25px;
+    margin-top: 10px;
+
+}
+#available span{
+    color: #c23152;
+}
+#brand{
+    font-size: 23px;
+    margin-top: 10px;
+
+}
+#brand span{
+    color: #c23152;
+}
+#OrderQuant{
+    font-size: 22px;
+    margin-top: 10px;
+
+}
+#OrderQuant span{
+    color: #c23152;
+}
+#shipping{
+    font-size: 20px;
+    margin-top: 10px;
+
+}
+#shipping span{
+    color: #c23152;
+}

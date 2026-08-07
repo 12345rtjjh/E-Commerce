@@ -7,7 +7,8 @@ const ProductCard = ({ product }) => {
   const [isWishlisted, setIsWishlisted] = useState(false);
   const navigate=useNavigate();
   function MoveToSingleCard(){
-  navigate('/card')
+    const APiData=product;
+  navigate('/card',{state:{product:APiData}})
   }
 
   const renderStars = (rating) => {
@@ -21,7 +22,7 @@ const ProductCard = ({ product }) => {
   };
 
   return (
-    <div className="product-card">
+    <div className="product-card" onClick={MoveToSingleCard}>
       <div className="product-image">
         <img src={product.images[0]} alt={product.brand}></img>
          <button 
@@ -43,7 +44,7 @@ const ProductCard = ({ product }) => {
             <span className="original-price">${product.originalPrice.toFixed(2)}</span>
           )}
         </div>
-        <button className="add-to-cart" onClick={MoveToSingleCard}>Add to Cart</button>
+        <button className="add-to-cart">Click to see</button>
       </div>
     </div>
   );

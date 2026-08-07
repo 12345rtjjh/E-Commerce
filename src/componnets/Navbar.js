@@ -1,8 +1,8 @@
 // Navbar.jsx
 import React, { useState } from 'react';
 import './Navbar.css';
-
 const Navbar = () => {
+  const [searchValue,fixedSearchValue]=useState('')
   const [isOpen, setIsOpen] = useState(false);
   // const [cartCount, setCartCount] = useState(3);
   const cartCount=3
@@ -10,10 +10,14 @@ const Navbar = () => {
   const toggleMenu = () => {
     setIsOpen(!isOpen);
   };
+  console.log(searchValue);
 
   return (
+    <>
     <nav className="navbar">
-      <div className="navbar-container">
+      
+         <input type='text' placeholder='Search a new product' onChange={(e)=>{fixedSearchValue(e.target.value)}}></input>
+    <div className="navbar-container">
         <div className="navbar-logo">
           <a href="/">
             <span className="logo-icon">🛍️</span> ShopHub
@@ -66,6 +70,7 @@ const Navbar = () => {
         </ul>
       </div>
     </nav>
+    </>
   );
 };
 
