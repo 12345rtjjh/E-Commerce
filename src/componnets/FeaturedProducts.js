@@ -6,7 +6,7 @@ import { searchContext } from './Context';
 
 const FeaturedProducts = ({ products }) => {
   const {inputValue}=useContext(searchContext)
- const FilteredProducts= products.filter(product=> product.brand?.includes(inputValue))
+ const FilteredProducts= products.filter(product=> product.title?.includes(inputValue))
   return (
     <section className="featured-products">
       <div className="container">

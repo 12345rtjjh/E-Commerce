@@ -27,7 +27,14 @@
   max-width: 1300px;
   padding: 0 30px;
 }
-
+#InputSearch{
+  width: 20%;
+  min-width: 180px;
+  height: 40px;
+  border-radius: 25px;
+  padding-left: 10px;
+  font-size: large;
+}
 .navbar-logo a {
   color: #fff;
   font-size: 1.8rem;
@@ -207,6 +214,7 @@
     padding-top: 20px;
     overflow-y: auto;
   }
+  
 
   .nav-menu.active {
     left: 0;

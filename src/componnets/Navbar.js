@@ -3,7 +3,7 @@ import React, { useContext, useState } from 'react';
 import './Navbar.css';
 import { searchContext } from './Context';
 const Navbar = () => {
-  // const [searchValue,fixedSearchValue]=useState('')
+
   const {inputValue,setInputValue}=useContext(searchContext);
   const [isOpen, setIsOpen] = useState(false);
   // const [cartCount, setCartCount] = useState(3);
@@ -12,21 +12,18 @@ const Navbar = () => {
   const toggleMenu = () => {
     setIsOpen(!isOpen);
   };
-  // console.log(searchValue);
+
 
   return (
     <>
     <nav className="navbar">
-      
-         <input type='text' value={inputValue} placeholder='Search a new product' onChange={(e)=>setInputValue(e.target.value)}></input>
-
-  
-    <div className="navbar-container">
+          <div className="navbar-container">
         <div className="navbar-logo">
           <a href="/">
             <span className="logo-icon">🛍️</span> ShopHub
           </a>
         </div>
+         <input type='text'id="InputSearch" value={inputValue} placeholder='Search a product' onChange={(e)=>setInputValue(e.target.value)}></input>
 
         <div className="menu-icon" onClick={toggleMenu}>
           <span className={isOpen ? 'hamburger open' : 'hamburger'}>
