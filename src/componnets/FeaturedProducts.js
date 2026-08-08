@@ -1,12 +1,12 @@
 
 import ProductCard from './ProductCard';
 import './FeaturedProducts.css';
-
-
+import { useContext } from 'react';
+import { searchContext } from './Context';
 
 const FeaturedProducts = ({ products }) => {
-  
-
+  const {inputValue}=useContext(searchContext)
+ const FilteredProducts= products.filter(product=> product.brand?.includes(inputValue))
   return (
     <section className="featured-products">
       <div className="container">
@@ -19,7 +19,7 @@ const FeaturedProducts = ({ products }) => {
           <a href="/products" className="view-all">View All →</a>
         </div>
         <div className="products-grid">
-          {products.map(product => (
+          {FilteredProducts.map(product => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
