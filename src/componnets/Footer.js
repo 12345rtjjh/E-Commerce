@@ -15,41 +15,36 @@ const Footer = () => {
               Your one-stop shop for amazing products at great prices.
               Quality guaranteed.
             </p>
-            <div className="social-links">
-              <a href="#" className="social-link">📘</a>
-              <a href="#" className="social-link">📸</a>
-              <a href="#" className="social-link">🐦</a>
-              <a href="#" className="social-link">▶️</a>
-            </div>
+          
           </div>
 
           <div className="footer-section">
             <h4>Shop</h4>
             <ul>
-              <li><a href="#">New Arrivals</a></li>
-              <li><a href="#">Best Sellers</a></li>
-              <li><a href="#">Sale</a></li>
-              <li><a href="#">Gift Cards</a></li>
+              <li>New Arrivals</li>
+              <li>Best Sellers</li>
+              <li>Sale</li>
+              <li>Gift Cards</li>
             </ul>
           </div>
 
           <div className="footer-section">
             <h4>Support</h4>
             <ul>
-              <li><a href="#">Help Center</a></li>
-              <li><a href="#">Returns</a></li>
-              <li><a href="#">Shipping</a></li>
-              <li><a href="#">Contact Us</a></li>
+              <li>Help Center</li>
+              <li>Returns</li>
+              <li>Shipping</li>
+              <li>Contact Us</li>
             </ul>
           </div>
 
           <div className="footer-section">
             <h4>Company</h4>
             <ul>
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">Careers</a></li>
-              <li><a href="#">Blog</a></li>
-              <li><a href="#">Privacy Policy</a></li>
+              <li>About Us</li>
+              <li>Careers</li>
+              <li>Blog</li>
+              <li>Privacy Policy</li>
             </ul>
           </div>
         </div>
