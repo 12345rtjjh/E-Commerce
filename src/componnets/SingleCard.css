@@ -14,6 +14,11 @@
     margin-top: 25px;
     border-radius: 15px;
 }
+@media screen and (max-width:420px) {
+    #singleCard{
+        flex-direction: column;
+    }
+}
 #imageDIV{
     height:80%;
     width:50%;
