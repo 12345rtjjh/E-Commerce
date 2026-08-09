@@ -14,7 +14,7 @@
     margin-top: 25px;
     border-radius: 15px;
 }
-@media screen and (max-width:420px) {
+@media screen and (max-width:450px) {
     #singleCard{
         flex-direction: column;
     }
