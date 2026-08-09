@@ -18,6 +18,11 @@
     #singleCard{
         flex-direction: column;
     }
+    #imageDIV {
+        margin-left: 80px;
+        height: 900px;
+    }
+   
 }
 #imageDIV{
     height:80%;
